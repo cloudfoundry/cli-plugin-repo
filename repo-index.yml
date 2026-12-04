@@ -110,7 +110,7 @@ plugins:
   company: VMware
   created: "2020-08-11T00:00:00Z"
   description: Tool to backup/restore Tanzu MySQL service instances
-  homepage: https://techdocs.broadcom.com/us/en/vmware-tanzu/data-solutions/tanzu-for-mysql-on-cloud-foundry/3-3/mysql-for-tpcf/index.html
+  homepage: https://techdocs.broadcom.com/tnz-mysql-for-cf
   name: ApplicationDataBackupRestore
   updated: "2026-11-06T14:00:18Z"
   version: 0.10.0
